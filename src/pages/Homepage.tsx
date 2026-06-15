@@ -322,3 +322,4 @@ function classNames(...classes: (false | string)[]): string {
     </>
   )
 }
+export default HomePage;
